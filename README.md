@@ -1,3 +1,8 @@
+
+
+https://github.com/user-attachments/assets/fc231f07-17f9-482f-af96-30d69913c63a
+
+
 # MCP Library Server with AI Agent
 
 A Model Context Protocol (MCP) based library management system with an AI agent powered by Claude.
