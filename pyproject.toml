@@ -1,0 +1,15 @@
+[project]
+name = "class21"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "anthropic>=0.84.0",
+    "asyncio>=4.0.0",
+    "fastmcp>=3.0.2",
+    "litellm>=1.82.0",
+    "openai-agents>=0.10.2",
+    "python-dotenv>=1.2.1",
+    "rich>=14.3.3",
+]

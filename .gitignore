@@ -1,0 +1,5 @@
+.env
+notes/
+__pycache__/
+.venv/
+agents_client/.env
